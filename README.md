@@ -193,13 +193,12 @@ More: [AI-Resume-Analyzer](https://github.com/Ali1510-gif/AI-Resume-Analyzer) ·
 
 </div>
 
-<!-- Contribution snake: turn on only after your graph is active (see .github/workflows/snake.yml)
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ali1510-gif/Ali1510-gif/output/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ali1510-gif/Ali1510-gif/output/github-contribution-grid-snake.svg" />
 </picture>
-</div> -->
+</div>
 
 <br/>
 
